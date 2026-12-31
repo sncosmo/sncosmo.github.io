@@ -1,7 +1,7 @@
-# JWST NIRCam F150W2 mean total system throughput (F150W2_mean_system_throughput.txt),
+# JWST NIRCam F150W2 mean total system throughput, version 7.0 (January 2025),
 # averaged over the detectors: telescope, optics, dichroic, filter and detector QE.
 # https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-instrumentation/nircam-filters
-# retrieved 2026-12-31
+# F150W2_mean_system_throughput.txt, retrieved 2026-12-31
 # Microns	Throughput
 0.398 0.0
 0.399 0.0

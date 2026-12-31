@@ -1,7 +1,7 @@
-# JWST NIRCam F322W2 mean total system throughput (F322W2_mean_system_throughput.txt),
+# JWST NIRCam F322W2 mean total system throughput, version 7.0 (January 2025),
 # averaged over the detectors: telescope, optics, dichroic, filter and detector QE.
 # https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-instrumentation/nircam-filters
-# retrieved 2026-12-31
+# F322W2_mean_system_throughput.txt, retrieved 2026-12-31
 # Microns	Throughput
 2.296355305 0.0
 2.297963397 0.0
